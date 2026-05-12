@@ -6,9 +6,8 @@ A clean, interactive, and fully responsive **Personal Finance Dashboard** built 
 
 ---
 
-## 🖥️ Live Preview
 
-https://fintrack-yashika-dashboard.netlify.app/
+
 
 
 ---
